@@ -1,0 +1,12 @@
+fastapi==0.115.0
+uvicorn==0.32.0
+sqlalchemy==2.0.29
+alembic==1.13.1
+pydantic-settings==2.4.0
+python-multipart==0.0.9
+websockets==13.0
+opencv-python-headless==4.10.0.84
+numpy==1.26.4
+ultralytics==8.3.0
+onnxruntime==1.18.0
+python-dotenv==1.0.1
